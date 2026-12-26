@@ -118,6 +118,8 @@ shellcheck -x -S warning server-setup.sh install.sh modules/*/*.sh tests/*.sh
 4. Отправьте в ветку (`git push origin feature/amazing-feature`)
 5. Откройте Pull Request
 
+При обращении с ошибкой укажите версию скрипта, дистрибутив и его версию, что ожидали и что получили. Не прикладывайте пароли, ключи или токены. [Как сформулировать вопрос — Спроси сразу](https://ask.kh0.ru/).
+
 ---
 
 ## 📄 Лицензия
